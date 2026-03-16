@@ -26,9 +26,8 @@ Cluster Inisghts
 - Cluster 3 - (Active Fishing) Slow speeds (~2.9 knots) with massive, continuous course changes, indicative of trawling, etc.
 
 ## Visualizations
-![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Unsupervised-orange.svg)
-![Library](https://img.shields.io/badge/Library-Scikit--Learn%20|%20Folium%20|%20Plotly-lightgrey.svg)
+<img width="1638" height="904" alt="Screenshot 2026-03-16 at 10 06 35 AM" src="https://github.com/user-attachments/assets/fb287a76-03ce-4e6f-bac8-ce1fa847275f" />
+<img width="953" height="926" alt="Screenshot 2026-03-16 at 10 07 35 AM" src="https://github.com/user-attachments/assets/e71983f6-51f4-4faf-afe2-a5990611998c" />
 
 ## Conclusion
 Illegal, Unreported, and Unregulated (IUU) fishing is one of the most important challenges in ocean conservation. Because those doing illegal fishing actively attempt to hide their behavior by disabling trackers or spoofing GPS data, traditional rules-based monitoring would be insufficient. 
